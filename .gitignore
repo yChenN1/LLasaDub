@@ -1,0 +1,24 @@
+# audio
+*.wav
+*.mp3
+*.flac
+
+# wandb
+wandb/
+**/wandb/
+
+# python
+__pycache__/
+*.pyc
+
+# logs
+*.log
+*.out
+*.err
+
+# env
+env_history.yml
+environment.yml
+
+# mac
+.DS_Store
